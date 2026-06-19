@@ -1,0 +1,18 @@
+NORTHWIND TRADING CO
+500 Market Street, Suite 12, Boston, MA 02109, USA
+
+INVOICE  #NW-88421
+
+Issued: 2026-04-18        Due: 2026-05-18
+Supplier: Northwind Trading Co
+Currency: USD
+
+  Item                                  Quantity   Price      Line total
+  Industrial label rolls (box of 6)            4   31.25          125.00
+  Thermal label printer, desktop               1  210.00          210.00
+
+  Subtotal ................................................... 335.00
+  Sales tax (6.25%) .......................................... 20.94
+  Amount due ................................................. 355.94
+
+Remit within 30 days. Thank you for your business.

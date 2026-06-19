@@ -1,0 +1,21 @@
+ACME OFFICE SUPPLIES LTD
+123 Industrial Estate, Leeds, LS1 4AB, United Kingdom
+VAT reg: GB 123 4567 89
+
+INVOICE
+
+Invoice number: INV-2026-0001
+Issue date: 4 May 2026
+Due date: 3 June 2026
+Bill to: Northgate Analytics Ltd
+
+Description                                 Qty    Unit price    Amount
+A4 printer paper, 80gsm (ream)               10         4.50      45.00
+Black toner cartridge, model TN-2420          2        68.00     136.00
+Ergonomic wired keyboard                      3        22.00      66.00
+
+                                          Subtotal:               247.00
+                                          VAT @ 20%:               49.40
+                                          Total (GBP):            296.40
+
+Payment terms: net 30 days. Please quote the invoice number on payment.

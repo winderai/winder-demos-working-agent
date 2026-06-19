@@ -1,0 +1,32 @@
+# Secrets — never commit real keys. .env.example is the tracked template.
+.env
+.env.*
+!.env.example
+
+# Autonomous loop working files — build harness, not part of the demo
+pummel.sh
+prompt.md
+PROGRESS.md
+
+# Autonomous loop run logs
+logs/
+
+# Idempotency cache for agent extraction calls (run output, not source)
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

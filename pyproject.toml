@@ -1,0 +1,45 @@
+[project]
+name = "winder-demos-working-agent"
+version = "0.1.0"
+description = "A working AI agent: invoice triage on LangGraph, routed through OpenRouter."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = { text = "MIT" }
+dependencies = [
+    # The agent framework. The invoice-triage loop is a state graph with cycles
+    # (validate -> repair, post -> retry); LangGraph models exactly that. See README D2.
+    "langgraph==1.2.6",
+    # Transport to OpenRouter via its OpenAI-compatible API. This is NOT a second
+    # provider: no call reaches OpenAI. One OPENROUTER_API_KEY covers everything.
+    "langchain-openai==1.3.2",
+    "langchain-core==1.4.8",
+    # Structured-output schema for the extraction step and the domain value objects.
+    "pydantic==2.13.4",
+    "python-dotenv==1.2.2",
+]
+
+[project.scripts]
+invoice-triage = "invoice_agent.run:main"
+
+[dependency-groups]
+dev = [
+    "pytest==9.1.1",
+    "ruff==0.15.18",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/invoice_agent"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "evals"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
